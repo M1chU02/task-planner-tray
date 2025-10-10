@@ -1,0 +1,16 @@
+{
+  "name": "task-planner-tray",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal dark task planner with deadlines & priorities. Lives in the system tray.",
+  "main": "main.js",
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-packager . TaskPlanner --platform=win32 --arch=x64 --icon=assets/icon.ico --overwrite"
+  },
+  "devDependencies": {
+    "electron": "^31.2.0"
+  }
+}
